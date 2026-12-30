@@ -1,7 +1,7 @@
 interface:
   display_name: 土豆姐 AI 使用方法 · 大白话指令优化
-  short_description: 大白话直接办事，也能优化提示词、核实方案、复盘纠错和培养 AI 员工。
-  default_prompt: 用 $poteto-prompt 理清我下面这段大白话，保留我的要求，直接给我可用的结果。
+  short_description: 先把大白话优化成可修改的提示词，等你明确确认开始后再执行任务。
+  default_prompt: 用 $poteto-prompt 先展示优化后的完整提示词，等我确认开始后再执行。
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:

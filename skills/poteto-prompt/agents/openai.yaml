@@ -1,7 +1,7 @@
 interface:
-  display_name: 土豆姐 AI 使用方法 · 大白话指令优化
-  short_description: 先把大白话优化成可修改的提示词，等你明确确认开始后再执行任务。
-  default_prompt: 用 $poteto-prompt 先展示优化后的完整提示词，等我确认开始后再执行。
+  display_name: poteto-prompt · 土豆姐（先给提示词，等我确认）
+  short_description: 只把你的大白话改写成提示词，问完就停。等你下一条消息确认开始。
+  default_prompt: 用 $poteto-prompt 只改写下面的需求，展示完整提示词并问我是否开始。本轮到此为止，等我下一条消息确认。
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:
